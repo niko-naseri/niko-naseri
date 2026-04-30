@@ -1,32 +1,28 @@
 # Hi, I am Niko 👋
 
-Master’s student in Information Technology with a focus on building practical skills in software, automation, and modern IT systems.
+Test Automation and System Engineer focused on system-level testing, hardware-software integration, and building reliable validation workflows.
 
-I am developing hands-on experience through projects in test automation, system-level testing, and real-world problem solving.
+## What I Do
+- Develop Python-based test automation solutions  
+- Perform system testing and integration validation  
+- Debug complex technical issues using structured root cause analysis  
+- Improve system reliability through testing and validation  
 
-## What I work with
+## Technical Focus
+- Test Automation (Python)  
+- System & Integration Testing  
+- Hardware-Software Systems  
+- Debugging and Technical Analysis  
 
-* Python and scripting
-* Test automation and system testing
-* Software and system-level problem solving
-* Debugging and technical analysis
+## Current Work
+- Building test automation frameworks and validation tools  
+- Working on system-level testing projects  
+- Expanding skills in automation and scalable testing systems  
 
-## Areas of interest
-
-* Artificial Intelligence and data-driven systems
-* Cloud computing and cybersecurity
-* Scalable and automated systems
-
-## Current focus
-
-* Strengthening software development and automation skills
-* Building projects in AI and cloud security
-* Applying practical approaches to real-world systems
-
-## Mindset
-
-I focus on learning by building real projects and continuously improving my technical depth.
+## Interests
+- Scalable test systems and automation  
+- Cloud-based testing environments  
+- Data-driven and intelligent systems  
 
 ## Connect with me
-
-* LinkedIn: https://www.linkedin.com/in/niko-naseri/
+LinkedIn: https://www.linkedin.com/in/niko-naseri/
